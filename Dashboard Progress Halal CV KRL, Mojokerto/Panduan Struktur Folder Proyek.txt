@@ -1,0 +1,56 @@
+Panduan Dasbor Proyek (Sistem Cerdas & Otomatis)
+Selamat datang! Dasbor ini sekarang sangat cerdas. Anda tidak perlu lagi khawatir tentang kode.
+
+Bayangkan dasbor ini seperti seorang asisten yang bisa membaca tabel Excel Anda (tasks.csv). Kolom apapun yang Anda tambahkan di tabel, akan otomatis muncul di kartu tugas pada dasbor.
+
+Pusat Kendali Anda: File data/tasks.csv
+Ini adalah satu-satunya file yang perlu Anda sentuh. Buka dengan program spreadsheet (Microsoft Excel, Google Sheets, dll.).
+
+Dasbor ini mencari beberapa kolom "ajaib" untuk fungsi utamanya. Pastikan kolom-kolom ini ada:
+
+Status (Paling Penting!)
+
+Ini menentukan di mana kartu tugas akan muncul.
+
+Isi dengan belum dimulai ➔ Masuk ke kolom "Belum Dikerjakan".
+
+Isi dengan progress ➔ Masuk ke kolom "Sedang Dikerjakan".
+
+Isi dengan complete ➔ Masuk ke kolom "Selesai".
+
+Deskripsi Kegiatan
+
+Ini akan menjadi judul utama pada kartu tugas.
+
+Trik: Awali deskripsi dengan tanda hubung (-) untuk membuatnya menjadi sub-tugas (tampilannya akan sedikit menjorok ke dalam).
+
+Tahapan
+
+Digunakan untuk membuat judul pengelompokan besar di dalam setiap kolom.
+
+Keajaiban Dimulai: Menambah Info Anda Sendiri
+Ini bagian terbaiknya. Anda bebas menambah kolom apapun yang Anda butuhkan di file tasks.csv. Aplikasi akan otomatis membacanya dan menampilkannya di kartu tugas.
+
+Contoh Skenario:
+
+Anda ingin melacak siapa yang me-review setiap tugas.
+
+Buka tasks.csv.
+
+Tambahkan kolom baru bernama Direview Oleh.
+
+Isi nama-nama reviewer di kolom tersebut untuk setiap tugas.
+
+Simpan file-nya.
+
+Hasilnya? Secara otomatis, setiap kartu tugas di dasbor sekarang akan menampilkan info "Direview Oleh" tanpa Anda perlu menyentuh kode sama sekali. Anda bisa menambahkan kolom untuk Anggaran, Prioritas, Link Dokumen, atau apapun yang Anda butuhkan!
+
+Singkatnya:
+
+Untuk Mengubah Isi Dasbor: Edit data/tasks.csv.
+
+Untuk Memindahkan Tugas: Ubah isi kolom Status.
+
+Untuk Menambah Info Baru: Cukup tambahkan kolom baru di tasks.csv.
+
+Selamat bekerja dengan dasbor cerdas Anda!
